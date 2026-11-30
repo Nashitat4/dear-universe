@@ -292,6 +292,97 @@ button:focus-visible {
     margin-bottom: 50px;
 }
 
+/* =====================================
+   NASA LOADING AND ERROR MESSAGES
+===================================== */
+
+.planet-status {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 22px 26px;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.planet-status strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+/* NASA loading message */
+
+.planet-loading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #121d39;
+    color: #B9CEFF;
+    border: 1px solid #819eff;
+    box-shadow: 0 0 25px rgba(129, 158, 255, 0.2);
+}
+
+.planet-loading p {
+    color: #dce6ff;
+}
+
+/* Animated loading spinner */
+
+.loading-spinner {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border: 3px solid rgba(185, 206, 255, 0.2);
+    border-top-color: #B9CEFF;
+    border-radius: 50%;
+    animation: loading-spin 0.8s linear infinite;
+}
+
+@keyframes loading-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* NASA error message */
+
+.planet-error {
+    background: #FFEA00;
+    color: #151515;
+    border: 1px solid #FFF477;
+    box-shadow: 0 0 25px rgba(255, 234, 0, 0.25);
+}
+
+.planet-error p {
+    color: #151515;
+}
+
+/* Retry button */
+
+.planet-retry-button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #151515;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.planet-retry-button:hover {
+    background: #333333;
+    color: white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .loading-spinner {
+        animation: none;
+    }
+}
+
+
 
 /* Planet gallery layout */
 
@@ -609,6 +700,39 @@ button:focus-visible {
     margin-bottom: 7px;
 }
 
+
+/* Scientific measurement definitions */
+
+.planet-definitions {
+    margin-top: 25px;
+    padding: 16px 20px;
+    background: #123D42;
+    border: 1px solid #4DBDB5;
+    color: #FFFFFF;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.planet-definitions summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.definition-content {
+    margin-top: 15px;
+}
+
+.planet-definitions p {
+    color: #FFFFFF;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.planet-definitions p:last-child {
+    margin-bottom: 0;
+}
+
 .planet-science-note {
     color: #8f9fbe;
     font-size: 13px;
@@ -709,6 +833,79 @@ button:focus-visible {
     line-height: 1.9;
     color: #c6d0e0;
 }
+
+
+
+/* AI explanation source notification */
+
+.planet-ai-notice {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    border-radius: 12px;
+}
+
+.planet-ai-notice[hidden] {
+    display: none;
+}
+
+/* Cached AI explanation */
+
+.planet-ai-notice.cached {
+    background: #FFDF00;
+    color: #151515;
+    padding: 16px 20px;
+    border: 1px solid #FFE766;
+    box-shadow: 0 0 18px rgba(255, 223, 0, 0.15);
+}
+
+.planet-ai-notice.cached strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.planet-ai-notice.cached p {
+    color: #151515;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Live AI explanation */
+
+.planet-ai-notice.live {
+    color: #a6baff;
+    font-size: 13px;
+}
+
+/* AI accuracy disclaimer */
+
+.planet-ai-disclaimer {
+    margin-top: 25px;
+    padding: 16px 20px;
+    background: #FFAA70;
+    border-radius: 12px;
+    color: #39251B;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.planet-ai-disclaimer[hidden] {
+    display: none;
+}
+
+.planet-ai-disclaimer strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.planet-ai-disclaimer p {
+    color: #39251B;
+    font-size: 14px;
+    margin: 0;
+}
+
 
 
 /* Gemini and NASA attribution */
@@ -865,5 +1062,499 @@ button:focus-visible {
     .planet-sphere,
     .planet-sphere::before {
         animation: none;
+    }
+}
+
+
+
+/* Individual planet textures and glows */
+
+.planet-style-0 {
+    --planet-texture: url("images/planets/kepler-186-f.jpg");
+    --texture-glow: #54BFA5;
+}
+
+.planet-style-1 {
+    --planet-texture: url("images/planets/trappist-1-e.jpg");
+    --texture-glow: #6495ED;
+}
+
+.planet-style-2 {
+    --planet-texture: url("images/planets/lhs-1140-b.jpg");
+    --texture-glow: #9DDFFF;
+}
+
+.planet-style-3 {
+    --planet-texture: url("images/planets/hd-189733-b.jpg");
+    --texture-glow: #3465FF;
+}
+
+.planet-style-4 {
+    --planet-texture: url("images/planets/55-cnc-e.jpg");
+    --texture-glow: #FF6B21;
+}
+
+.planet-style-5 {
+    --planet-texture: url("images/planets/kepler-16-b.jpg");
+    --texture-glow: #D9A65C;
+}
+
+.planet-style-6 {
+    --planet-texture: url("images/planets/wasp-12-b.jpg");
+    --texture-glow: #E83B45;
+}
+
+.planet-style-7 {
+    --planet-texture: url("images/planets/kelt-9-b.jpg");
+    --texture-glow: #FFB52E;
+}
+
+.planet-style-8 {
+    --planet-texture: url("images/planets/wasp-76-b.jpg");
+    --texture-glow: #A66BFF;
+}
+
+.planet-style-9 {
+    --planet-texture: url("images/planets/gj-1214-b.jpg");
+    --texture-glow: #45D6CC;
+}
+
+/* Planet appearance */
+
+.planet-sphere {
+    background-image: var(--planet-texture);
+    background-size: 200% 100%;
+    background-repeat: repeat-x;
+    background-position: 0 center;
+    border-radius: 50%;
+    overflow: hidden;
+
+    box-shadow:
+    inset -18px -10px 35px rgba(0, 0, 0, 0.55),
+    inset 5px 3px 15px rgba(255, 255, 255, 0.12),
+    0 0 18px var(--texture-glow);
+
+    animation: texture-rotation 45s linear infinite;
+}
+
+/* Remove the previous artificial surface patterns */
+
+.planet-sphere::before {
+    display: none;
+}
+
+/* Realistic spherical lighting */
+
+.planet-sphere::after {
+    background: radial-gradient(
+        circle at 28% 25%,
+        rgba(255, 255, 255, 0.15) 0%,
+        transparent 35%,
+        rgba(0, 0, 0, 0.15) 55%,
+        rgba(0, 0, 0, 0.45) 80%,
+        rgba(0, 0, 0, 0.85) 100%
+    );
+}
+
+/* Continuous planet rotation */
+
+@keyframes texture-rotation {
+    from {
+        background-position: 0 center;
+    }
+
+    to {
+        background-position: 200% center;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .planet-sphere {
+        animation: none;
+    }
+}
+
+
+
+/* Starfield background */
+
+#explore {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+#explore::before,
+#explore::after {
+    content: "";
+    position: absolute;
+    inset: -50px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Small distant stars */
+
+#explore::before {
+    background-image:
+        radial-gradient(1px 1px at 25px 35px, white, transparent),
+        radial-gradient(1px 1px at 85px 120px, #B9CEFF, transparent),
+        radial-gradient(1px 1px at 150px 60px, white, transparent),
+        radial-gradient(1px 1px at 220px 180px, white, transparent);
+
+    background-size: 270px 230px;
+    animation: distant-stars 6s ease-in-out infinite alternate;
+}
+
+/* Brighter sparkling stars */
+
+#explore::after {
+    background-image:
+        radial-gradient(2px 2px at 45px 75px, white, transparent),
+        radial-gradient(1.5px 1.5px at 180px 140px, #C4D5FF, transparent),
+        radial-gradient(2px 2px at 290px 250px, white, transparent);
+
+    background-size: 350px 310px;
+    animation: sparkling-stars 4s ease-in-out infinite alternate;
+}
+
+/* Gentle star movement */
+
+@keyframes distant-stars {
+    from {
+        opacity: 0.25;
+        transform: translate(0, 0);
+    }
+
+    to {
+        opacity: 0.65;
+        transform: translate(15px, -10px);
+    }
+}
+
+@keyframes sparkling-stars {
+    from {
+        opacity: 0.2;
+        transform: translate(0, 0);
+    }
+
+    to {
+        opacity: 0.9;
+        transform: translate(-10px, 15px);
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    #explore::before,
+    #explore::after {
+        animation: none;
+        opacity: 0.5;
+    }
+}
+
+
+/* Shared space background */
+
+body {
+    background: radial-gradient(
+        ellipse at 75% 50%,
+        #070a14 0%,
+        #03050d 45%,
+        #010208 100%
+    );
+    background-attachment: fixed;
+    isolation: isolate;
+}
+
+.hero,
+.section,
+#explore,
+.site-footer {
+    background: transparent;
+}
+
+/* Galaxy image on homepage only */
+
+.galaxy {
+    position: absolute;
+    z-index: 1;
+    opacity: 0.85;
+}
+
+/* Remove separate star backgrounds */
+
+.stars {
+    display: none;
+}
+
+#explore::before,
+#explore::after {
+    display: none;
+}
+
+/* Shared animated stars */
+/* Independent sparkling stars */
+
+.starfield {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.space-star {
+    position: absolute;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 0 5px #B9CEFF;
+
+    animation:
+        star-blink var(--blink-speed) ease-in-out infinite,
+        star-drift var(--drift-speed) ease-in-out infinite alternate;
+
+    animation-delay: var(--delay);
+}
+
+@keyframes star-blink {
+    0%, 100% {
+        opacity: 0.2;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+@keyframes star-drift {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(var(--move-x), var(--move-y));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .space-star {
+        animation: none;
+        opacity: 0.6;
+    }
+}
+
+/* Integrated footer */
+
+.site-footer {
+    text-align: center;
+    padding: 50px 20px;
+    border: none;
+}
+
+.site-footer p {
+    color: #AEB8D0;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 6px 0;
+}
+
+.site-footer p:first-child {
+    color: #A6BAFF;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Planet comparison button */
+
+.comparison-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin: 45px 0 20px;
+}
+
+.compare-button {
+    background: #A8E6CF;
+    color: #16382D;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.compare-button:hover {
+    background: #C2F5E3;
+    box-shadow: 0 0 15px rgba(168, 230, 207, 0.4);
+}
+
+/* Individual planet view */
+
+body.planet-view .hero,
+body.planet-view .comparison-toolbar,
+body.planet-view .site-footer,
+body.planet-view #explore > h2,
+body.planet-view #explore > p {
+    display: none;
+}
+
+body.planet-view #explore {
+    padding-top: 40px;
+    min-height: 100vh;
+}
+
+
+/* Planet comparison view */
+
+.comparison-view {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.comparison-view > h2 {
+    text-align: center;
+    font-size: 38px;
+    margin: 30px 0 15px;
+}
+
+.comparison-view > p {
+    text-align: center;
+}
+
+/* Back button */
+
+.comparison-back {
+    background: transparent;
+    color: #C4D5FF;
+    border: 1px solid #526181;
+    border-radius: 25px;
+    padding: 12px 22px;
+    cursor: pointer;
+}
+
+/* Planet dropdowns */
+
+.comparison-selectors {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin: 35px 0;
+}
+
+.comparison-selectors select {
+    width: 100%;
+    padding: 15px;
+    background: #121A2C;
+    color: white;
+    border: 1px solid #526181;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Side-by-side planets */
+
+.comparison-planets {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.comparison-planets .planet-sphere {
+    width: min(240px, 100%);
+    height: auto;
+    aspect-ratio: 1;
+    margin: 0 auto 25px;
+}
+
+.comparison-planets h3 {
+    font-size: 23px;
+}
+
+/* Scientific comparison table */
+
+.comparison-table-wrapper {
+    overflow-x: auto;
+    border: 1px solid #303B52;
+    border-radius: 12px;
+    background: rgba(10, 15, 28, 0.9);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #303B52;
+}
+
+.comparison-table th {
+    background: #126B9E;
+    color: white;
+}
+
+.comparison-table td {
+    color: #D5DEF0;
+}
+
+.comparison-table td:first-child {
+    font-weight: bold;
+}
+
+.comparison-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Comparison warning */
+
+.comparison-warning {
+    background: #FFDF00;
+    color: #151515 !important;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Scientific disclaimer */
+
+.comparison-note {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #AEB8D0;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 650px) {
+    .comparison-selectors,
+    .comparison-planets {
+        gap: 15px;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .comparison-planets h3 {
+        font-size: 17px;
+    }
+
+    .comparison-view > h2 {
+        font-size: 28px;
     }
 }
