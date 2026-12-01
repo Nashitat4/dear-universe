@@ -20,11 +20,16 @@ if OUTPUT_FILE.exists():
 else:
     results = []
 
-# Use the same NASA data from the previous evaluation
-if results:
-    planets = [result["nasa_data"] for result in results]
-else:
-    planets = get_planets()
+# Use the same NASA data from the original evaluation
+INPUT_FILE = BASE_FOLDER / "evaluation" / "generated_explanations.json"
+
+with open(INPUT_FILE, "r", encoding="utf-8") as file:
+    original_results = json.load(file)
+
+planets = [result["nasa_data"] for result in original_results]
+
+if len(planets) != 10 or len({p["pl_name"] for p in planets}) != 10:
+    raise ValueError("Expected 10 unique planets.")
 
 # Organize existing results by planet name
 saved_results = {

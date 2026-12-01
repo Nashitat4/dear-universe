@@ -82,7 +82,7 @@
     {
         "planet_name": "Kepler-16 b",
         "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-29T21:23:33.222734",
+        "generated_at": "2026-11-30T13:53:43.680869",
         "nasa_data": {
             "pl_name": "Kepler-16 b",
             "pl_rade": 8.4493,
@@ -92,9 +92,8 @@
             "sy_dist": 75.0852,
             "hostname": "Kepler-16"
         },
-        "explanation": null,
-        "status": "failed",
-        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 5h36m25.416834651s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '20185s'}]}}"
+        "explanation": "A WORLD BEYOND EARTH\nFar across the galaxy, about 245 light-years away, we find Kepler-16 b. This intriguing exoplanet orbits a star named Kepler-16, and it stands out as a world significantly larger than Earth with a notably shorter year.\n\nWHAT SCIENCE TELLS US\nKepler-16 b is a truly large world; its radius is about 8.45 times Earth's radius, making it 744.93% larger than our home planet. Its year is considerably shorter than an Earth year, lasting about 0.63 Earth years, or roughly 229 Earth days. The estimated equilibrium temperature for Kepler-16 b is around -67 degrees Celsius. This is a theoretical value based on the energy it absorbs from its star and how it reflects heat, not necessarily its actual surface temperature. It receives about 0.25 times the stellar energy Earth gets.\n\nCOULD LIFE EXIST HERE?\nThe estimated -67 degrees Celsius temperature suggests Kepler-16 b is a very cold world, potentially challenging for Earth-like life, especially given it receives much less stellar energy than Earth. However, this is an estimate; we lack information on its atmosphere, composition, or if liquid water could exist. With our current data, confirming habitability isn't possible.",
+        "status": "success"
     },
     {
         "planet_name": "WASP-12 b",
@@ -115,7 +114,7 @@
     {
         "planet_name": "KELT-9 b",
         "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-29T20:43:33.816878",
+        "generated_at": "2026-11-30T13:54:09.570937",
         "nasa_data": {
             "pl_name": "KELT-9 b",
             "pl_rade": 21.70058664,
@@ -125,14 +124,13 @@
             "sy_dist": 204.455,
             "hostname": "KELT-9"
         },
-        "explanation": null,
-        "status": "failed",
-        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 6h16m25.521122516s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '22585s'}]}}"
+        "explanation": "A WORLD BEYOND EARTH\nMeet KELT-9 b, a giant world orbiting a distant star called KELT-9, about 667 light-years away. This exoplanet stands out for its incredible size, astonishingly hot conditions, and an unbelievably short year that lasts less than two Earth days.\n\nWHAT SCIENCE TELLS US\nKELT-9 b is truly enormous! Its radius is about 21.7 times larger than Earth's. It whips around its host star incredibly fast; one year lasts only about 1.48 Earth days, much shorter than our year. Scientists estimate its equilibrium temperature to be around an astonishing 3921 Kelvin (about 3648 degrees Celsius). This isn't a surface measurement, but an estimate based on the immense stellar energy it receives – an incredible 44,900 times more than Earth gets.\n\nCOULD LIFE EXIST HERE?\nBased on these measurements, KELT-9 b's estimated extreme temperature makes it highly unlikely for Earth-like life to exist. The conditions appear far too hot for anything familiar to us. While we know its size and estimated heat, we lack information on its composition, atmosphere, or liquid water. These few measurements alone cannot confirm habitability, but they paint a picture of a truly alien and inhospitable world.",
+        "status": "success"
     },
     {
         "planet_name": "WASP-76 b",
         "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-29T20:43:39.214345",
+        "generated_at": "2026-11-30T13:54:31.032712",
         "nasa_data": {
             "pl_name": "WASP-76 b",
             "pl_rade": 20.78145022,
@@ -142,14 +140,13 @@
             "sy_dist": 194.459,
             "hostname": "WASP-76"
         },
-        "explanation": null,
-        "status": "failed",
-        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 6h16m20.152046342s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '22580s'}]}}"
+        "explanation": "A WORLD BEYOND EARTH\nWASP-76 b is an extraordinary exoplanet located about 634 light-years from Earth, orbiting its host star, WASP-76. This distant world has captured our attention with its immense size, exceptionally short year, and the intense energy it receives from its star.\n\nWHAT SCIENCE TELLS US\nWASP-76 b is a truly massive world; its radius is about 20.8 times larger than Earth's. It also has an incredibly short year, completing one orbit around its star, WASP-76, in just 1.8 Earth days. Scientists estimate its equilibrium temperature to be around 1955 degrees Celsius. This is a theoretical estimate based on the energy the planet receives from its star, assuming how much light it reflects and how heat is distributed. It's not a confirmed surface temperature. This planet receives an astounding amount of stellar energy—about 4104 times more than Earth gets from our Sun!\n\nCOULD LIFE EXIST HERE?\nBased on the measurements we have, WASP-76 b presents extreme conditions that would be very challenging for life as we know it. The estimated equilibrium temperature of about 1955 degrees Celsius, combined with the immense stellar energy it receives, suggests an environment far too hot to support liquid water. While we know its size, we don't have information about its composition, whether it has an atmosphere, or if it possesses a solid surface. These initial measurements give us a glimpse, but they alone are not enough to confirm if life could ever exist on this distant and extreme world.",
+        "status": "success"
     },
     {
         "planet_name": "GJ 1214 b",
         "model": "gemini-2.5-flash",
-        "generated_at": "2026-11-29T20:43:44.584308",
+        "generated_at": "2026-11-30T13:54:51.141079",
         "nasa_data": {
             "pl_name": "GJ 1214 b",
             "pl_rade": 2.733,
@@ -159,8 +156,7 @@
             "sy_dist": 14.6427,
             "hostname": "GJ 1214"
         },
-        "explanation": null,
-        "status": "failed",
-        "error": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 6h16m14.718115242s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '22574s'}]}}"
+        "explanation": "A WORLD BEYOND EARTH\nImagine a world over 47 light-years away! This is GJ 1214 b, an exoplanet orbiting a star called GJ 1214. Its unique measurements reveal a planet with an incredibly short year and an estimated temperature that would be extreme for Earth-like life, receiving a tremendous amount of energy from its host star.\n\nWHAT SCIENCE TELLS US\nGJ 1214 b is significantly larger than Earth, with a radius about 2.7 times greater. Its year is astonishingly short, lasting only about 1.6 Earth days, which is much shorter than our own. Scientists estimate its equilibrium temperature to be around 294 degrees Celsius. This is a theoretical temperature based on the energy it receives from its star, assuming how much light it reflects, and doesn't account for an atmosphere. GJ 1214 b receives about 17.2 times more stellar energy than Earth does.\n\nCOULD LIFE EXIST HERE?\nBased on the available measurements, the estimated equilibrium temperature of 294 degrees Celsius presents a significant challenge for life as we know it. While we know GJ 1214 b is much larger than Earth and receives a vast amount of energy, we don't have data on its actual surface temperature, whether it has an atmosphere, or what it's made of. Without this crucial information, we cannot confirm if conditions suitable for life could exist on GJ 1214 b. These initial measurements provide important clues, but much more research is needed.",
+        "status": "success"
     }
 ]

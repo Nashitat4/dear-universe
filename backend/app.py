@@ -11,7 +11,7 @@ BASE_FOLDER = Path(__file__).resolve().parent.parent
 FRONTEND_FOLDER = BASE_FOLDER / "frontend"
 
 # Use saved explanations during frontend testing
-CACHE_ONLY = True
+CACHE_ONLY = False  # Set to True to use cached explanations only
 
 
 # Saved AI explanations used when Gemini is unavailable
@@ -101,23 +101,24 @@ def explain():
             "error": "Planet not found."
         }), 404
 
+    # Cache-only mode for frontend testing
+    if CACHE_ONLY:
+        cached = get_cached_explanation(planet_name)
 
-        # Cache-only mode for frontend testing
-        if CACHE_ONLY:
-            cached = get_cached_explanation(planet_name)
-
-            if cached:
-                return jsonify({
-                    "planet_name": planet_name,
-                    "explanation": cached["explanation"],
-                    "source": "cached",
-                    "generated_at": cached.get("generated_at"),
-                    "message": "Showing a previously generated AI explanation."
-                })
-
+        if cached:
             return jsonify({
-                "error": "No saved explanation is available for this planet."
-            }), 503
+                "planet_name": planet_name,
+                "explanation": cached["explanation"],
+                "source": "cached",
+                "generated_at": cached.get("generated_at"),
+                "message": "Showing a previously generated AI explanation."
+            })
+
+        return jsonify({
+            "error": "AI explanations are temporarily unavailable. Please try again later."
+        }), 503
+
+
     # Attempt to generate a live AI explanation
     try:
         explanation = explain_planet(selected_planet)

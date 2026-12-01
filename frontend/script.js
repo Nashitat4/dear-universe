@@ -15,7 +15,7 @@ exploreButton.addEventListener("click", function () {
 // Format numbers
 function formatValue(value, decimals = 2) {
     if (value === null || value === undefined) {
-        return "Unknown";
+        return "Data currently unavailable";
     }
 
     return Number(value).toFixed(decimals);
@@ -25,7 +25,7 @@ function formatValue(value, decimals = 2) {
 // Format NASA measurements
 function measurement(value, unit, decimals = 2) {
     if (value === null || value === undefined) {
-        return "Unknown";
+        return "Data currently unavailable";
     }
 
     return formatValue(value, decimals) + " " + unit;
@@ -79,7 +79,7 @@ function showAllPlanets() {
         information.className = "planet-information";
 
         information.appendChild(
-            createDetail("Host Star", planet.hostname || "Unknown")
+            createDetail("Host Star", planet.hostname || "Data currently unavailable")
         );
 
         information.appendChild(
@@ -220,7 +220,7 @@ function showPlanetDetails(planet, index) {
     measurements.className = "planet-detail-measurements";
 
     const details = [
-        ["Host Star", planet.hostname || "Unknown"],
+        ["Host Star", planet.hostname || "Data currently unavailable"],
         ["Radius", measurement(planet.pl_rade, "Earth radii")],
         ["Equilibrium Temperature", measurement(planet.pl_eqt, "K", 0)],
         ["Orbital Period", measurement(planet.pl_orbper, "days")],
@@ -385,11 +385,10 @@ function showPlanetDetails(planet, index) {
         if (result.source === "cached") {
             aiNotice.className = "planet-ai-notice cached";
 
-            aiNotice.innerHTML = `
-                <strong>✦ A little cosmic delay</strong>
-                <p>Gemini is temporarily unavailable. You're viewing
-                a previously generated AI explanation.</p>
-            `;
+        aiNotice.innerHTML = `
+            <strong>✦ A story from our archive</strong>
+            <p>Showing a previously generated AI explanation.</p>
+        `;
 
         } else {
             aiNotice.className = "planet-ai-notice live";
@@ -400,18 +399,28 @@ function showPlanetDetails(planet, index) {
             aiButton.textContent = "Story Unfolded";
             aiButton.disabled = true;
 
-        } catch (error) {
-            console.error(error);
 
-        aiResult.innerHTML = `
-            <div class="planet-status planet-error" role="alert">
-                <strong>✦ The universe is taking a moment</strong>
-                <p>We couldn't load this planet's story right now.
-                Please try again later.</p>
-            </div>
-        `;
+    } catch (error) {
+    console.error(error);
 
-            aiButton.textContent = "Try Again";
+    const message = error instanceof TypeError
+        ? "Unable to connect to the server. Please try again."
+        : error instanceof SyntaxError
+            ? "The server returned an unexpected response. Please try again."
+            : error.message || "AI explanations are temporarily unavailable. Please try again later.";
+
+    aiResult.innerHTML = `
+        <div class="planet-status planet-error" role="alert">
+            <strong>✦ The universe is taking a moment</strong>
+            <p></p>
+        </div>
+    `;
+
+
+
+    aiResult.querySelector("p").textContent = message;
+
+    aiButton.textContent = "Try Again";
 
             } finally {
                 if (aiButton.textContent === "Try Again") {
@@ -486,13 +495,17 @@ async function loadPlanets() {
         planetContainer.innerHTML = `
             <div class="planet-status planet-error" role="alert">
                 <strong>✦ Lost in space</strong>
-                <p>We couldn't retrieve planetary data from NASA.
-                Please try again.</p>
+                <p></p>
                 <button type="button" class="planet-retry-button">
                     Try Again
                 </button>
             </div>
         `;
+
+        planetContainer.querySelector(".planet-error p").textContent =
+            error instanceof TypeError
+                ? "Unable to connect to the server. Please try again."
+                : "We couldn't retrieve planetary data from NASA. Please try again.";
 
         planetContainer
             .querySelector(".planet-retry-button")
@@ -722,7 +735,7 @@ function updateComparison() {
 
         values.forEach(function(value) {
             const cell = document.createElement("td");
-            cell.textContent = value ?? "Unknown";
+            cell.textContent = value ?? "Data currently unavailable";
             row.appendChild(cell);
         });
 
