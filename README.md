@@ -1,14 +1,21 @@
+
 # Dear Universe
 
 AI-Powered Exoplanet Habitability Explorer
 
 ## Project Overview
 
-Dear Universe is an interactive web application that helps users explore planets outside our solar system using scientific data and artificial intelligence.
+Dear Universe is an interactive web application that helps users explore planets outside our solar system using NASA data and artificial intelligence.
 
-Scientific information about exoplanets can be difficult to understand without an astronomy background. This project uses NASA data and AI-generated explanations to make this information easier to understand.
+The goal of this project is to make scientific information about exoplanets easier to understand, especially for people without an astronomy background.
 
-The application also helps users understand what planetary measurements can tell us about potential habitability and what information is still unknown.
+## Project Presentation
+
+[Watch the Full Project Presentation on YouTube](https://youtu.be/SERzTDtkkWs)
+
+## Application Demonstration
+
+[Watch the Dear Universe Application Demo on YouTube](https://youtu.be/RGA5AkaYrx4)
 
 ## Features
 
@@ -16,8 +23,8 @@ The application also helps users understand what planetary measurements can tell
 - View scientific measurements from NASA.
 - Generate planet explanations using Gemini AI.
 - Compare the scientific properties of two planets.
-- Learn about different scientific measurements.
-- Explore animated planets and an interactive space-themed interface.
+- Learn the meaning of scientific measurements.
+- Explore animated planets and a space-themed interface.
 - Access saved AI explanations when live generation is unavailable.
 - Display error messages and retry options.
 
@@ -51,15 +58,13 @@ https://exoplanetarchive.ipac.caltech.edu/
 - WASP-76 b
 - GJ 1214 b
 
-These planets were selected to represent different planetary sizes, temperatures, orbital periods and environmental conditions.
+These planets were selected to represent different sizes, temperatures, orbital periods and environmental conditions.
 
 ## Tools and Technologies
 
 - Python
 - Flask
-- HTML
-- CSS
-- JavaScript
+- HTML, CSS and JavaScript
 - NASA Exoplanet Archive API
 - Gemini 2.5 Flash
 - GPT-OSS 120B through Groq
@@ -70,8 +75,8 @@ These planets were selected to represent different planetary sizes, temperatures
 ## How It Works
 
 1. The backend retrieves planetary data from NASA.
-2. Python performs scientific calculations and unit conversions.
-3. The frontend displays the planetary information.
+2. The frontend displays the planetary measurements.
+3. Python performs scientific calculations and unit conversions.
 4. Scientific data and calculated values are sent to Gemini using a structured prompt.
 5. Gemini generates an explanation in simple English.
 6. The explanation is displayed on the planet's individual page.
@@ -79,7 +84,9 @@ These planets were selected to represent different planetary sizes, temperatures
 
 ## AI Evaluation
 
-The AI-generated explanations are evaluated using eight criteria:
+I evaluated 30 AI-generated explanations across three experiments using the same NASA measurements for 10 planets.
+
+The evaluation rubric includes eight criteria:
 
 1. Introduction accuracy
 2. Planet radius comparison
@@ -90,19 +97,23 @@ The AI-generated explanations are evaluated using eight criteria:
 7. Scientific grounding
 8. Clarity and simplicity
 
-Each criterion receives a score of 0 or 1. Each planet can receive a maximum score of 8.
+Each criterion received 1 point if the requirement was met and 0 if it was not. Each explanation could receive a maximum of 8 points, giving each experiment a maximum of 80 points.
 
-The evaluation includes three experiments:
+The explanations were manually evaluated using the rubric and Python-generated reference values.
 
-- Original Gemini explanations
-- Gemini explanations using an improved prompt and Python calculations
-- GPT-OSS 120B explanations using the same improved prompt and calculations
+### Evaluation Results
 
-The purpose of this evaluation is to examine whether scientific preprocessing and improved instructions help produce more accurate explanations. It also compares the performance of two AI models using the same scientific information.
+| Experiment | Score | Percentage |
+|---|---:|---:|
+| Original Gemini | 66/80 | 82.50% |
+| Improved Gemini | 77/80 | 96.25% |
+| GPT-OSS 120B | 63/80 | 78.75% |
+
+Improved Gemini achieved the highest rubric score after introducing scientific calculations and clearer prompt instructions. However, some scientific errors remained.
 
 Gemini is used in the web application. GPT-OSS 120B is used only for evaluation.
 
-Generated explanations, evaluation scores, scripts and comparison charts are available in the evaluation folder.
+Generated explanations, evaluation scores, scripts and charts are available in the evaluation folder. Further details are provided in the final project report.
 
 ## Project Structure
 
@@ -163,7 +174,7 @@ GROQ_API_KEY=your_groq_api_key_here
 
 A Gemini API key is required for live AI explanations.
 
-A Groq API key is only required to generate explanations for the second-model evaluation.
+A Groq API key is only required for generating GPT-OSS explanations for evaluation.
 
 API keys can be obtained from:
 
@@ -196,31 +207,31 @@ Generate GPT-OSS 120B explanations:
 python evaluation/generate_groq_explanations.py
 ```
 
-Generate the original evaluation charts:
+Generate evaluation charts:
 
 ```powershell
 python evaluation/generate_charts.py
 ```
 
-Generate the model comparison charts:
+Generate model comparison charts:
 
 ```powershell
 python evaluation/compare_models.py
 ```
 
-Previously completed explanations are preserved by the generation scripts. Evaluation scores are assigned separately using the eight-point rubric.
+Previously completed explanations are preserved by the generation scripts. Evaluation scores are assigned manually using the eight-point rubric.
 
 ## Limitations
 
 - The application focuses on 10 selected exoplanets.
 - Some scientific measurements may be unavailable.
-- AI-generated explanations may contain scientific or numerical errors.
+- AI-generated explanations may contain errors.
 - Equilibrium temperature is an estimate, not a confirmed surface temperature.
-- The available scientific measurements cannot confirm whether a planet supports life.
+- The available measurements cannot confirm whether a planet supports life.
 - Planet images are artistic illustrations, not actual photographs.
 - Live AI explanations depend on API availability and usage limits.
-- Evaluation scores involve judgment and may vary between evaluators.
-- The effects of the improved prompt and Python calculations were not evaluated separately.
+- Manual evaluation scores may vary between evaluators.
+- The effects of improved prompting and Python calculations were not evaluated separately.
 
 ## References and Acknowledgements
 
@@ -232,16 +243,14 @@ Previously completed explanations are preserved by the generation scripts. Evalu
 - Matplotlib: https://matplotlib.org/
 - NumPy: https://numpy.org/
 
-ChatGPT assisted with project planning, outlining and frontend UI design.
+ChatGPT assisted with project planning, outlining and frontend UI design. AI-assisted frontend design was used with the professor's permission.
 
 ## Course Information
+
+Nashitat Ahsan
 
 CSI 4130 Final Project
 
 Oakland University
 
 Fall 2026
-
-## Presentation Video
-
-Link will be added after recording.
