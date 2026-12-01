@@ -134,7 +134,6 @@ The following instructions are for Windows using PowerShell.
 ```powershell
 git clone https://github.com/Nashitat4/dear-universe.git
 cd dear-universe
-git checkout nashitat
 ```
 
 ### 2. Create a virtual environment
