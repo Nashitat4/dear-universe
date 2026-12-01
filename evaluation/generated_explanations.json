@@ -1,0 +1,162 @@
+[
+    {
+        "planet_name": "Kepler-186 f",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:42:42.605232",
+        "nasa_data": {
+            "pl_name": "Kepler-186 f",
+            "pl_rade": 1.17,
+            "pl_eqt": 177.0,
+            "pl_orbper": 129.9441,
+            "pl_insol": 0.3,
+            "sy_dist": 177.594,
+            "hostname": "Kepler-186"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nImagine a planet over 177 parsecs away, named Kepler-186 f! This distant world is particularly interesting because it's only a little bigger than Earth, and it receives significantly less energy from its star than our planet does from the Sun.\n\nWHAT SCIENCE TELLS US\nKepler-186 f is about 1.17 times the radius of Earth, making it just a bit larger than our home world. It completes an orbit around its star in about 130 Earth days, so its \"year\" is much shorter than ours. Its estimated equilibrium temperature is around 177 Kelvin (about -96 degrees Celsius). This is a calculated estimate based on the stellar energy the planet receives, assuming some energy is reflected and that heat is distributed around the planet. Kepler-186 f receives only about 0.3 times the amount of energy from its host star compared to what Earth gets from the Sun, suggesting a much cooler environment.\n\nCOULD LIFE EXIST HERE?\nKepler-186 f’s size, being slightly larger than Earth, is an interesting clue. However, with an estimated equilibrium temperature of -96 degrees Celsius and significantly less received stellar energy than Earth, it appears quite cold. These measurements alone don't tell us if it has an atmosphere, a solid surface, or liquid water – all crucial factors for life as we know it. We only know its estimated size, orbital period, and energy input. Much remains unknown, such as its exact composition or actual surface conditions. Therefore, these measurements alone cannot confirm if life could exist on Kepler-186 f.",
+        "status": "success"
+    },
+    {
+        "planet_name": "TRAPPIST-1 e",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:43:02.534749",
+        "nasa_data": {
+            "pl_name": "TRAPPIST-1 e",
+            "pl_rade": 0.92,
+            "pl_eqt": 249.7,
+            "pl_orbper": 6.101013,
+            "pl_insol": 0.646,
+            "sy_dist": 12.42988881,
+            "hostname": "TRAPPIST-1"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nImagine a world not much smaller than Earth, orbiting its star incredibly fast! TRAPPIST-1 e is an intriguing exoplanet located relatively close to us, just over 12 parsecs away. Its dimensions and swift orbit are some of the first fascinating details scientists have learned about this distant world.\n\nWHAT SCIENCE TELLS US\nTRAPPIST-1 e is quite a compact world, with a radius about 0.92 times that of Earth, making it a little smaller than our home planet. Its \"year\" is incredibly short, lasting just over six Earth days as it zips around its star. Scientists estimate its equilibrium temperature to be about 249.7 Kelvin (around -23 degrees Celsius). This is an estimate based on the energy it receives from its star, assuming how it reflects and distributes that heat. Overall, TRAPPIST-1 e receives about 0.646 times the stellar energy that Earth gets from our Sun, so roughly two-thirds.\n\nCOULD LIFE EXIST HERE?\nWith a size quite comparable to Earth, TRAPPIST-1 e sparks curiosity. However, based on the energy it receives from its star, its estimated equilibrium temperature of about -23 degrees Celsius is below the freezing point of water. While it gets roughly two-thirds of the stellar energy Earth does, we don't know if it has an atmosphere to trap heat, or if liquid water, a key ingredient for life as we know it, could exist on its surface. These measurements give us clues, but without more information about its composition, atmosphere, and actual surface conditions, we cannot confirm if life could exist on TRAPPIST-1 e. It remains a fascinating world to study!",
+        "status": "success"
+    },
+    {
+        "planet_name": "LHS 1140 b",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:43:18.910328",
+        "nasa_data": {
+            "pl_name": "LHS 1140 b",
+            "pl_rade": 1.73,
+            "pl_eqt": 226.0,
+            "pl_orbper": 24.73723,
+            "pl_insol": 0.43,
+            "sy_dist": 14.9861,
+            "hostname": "LHS 1140"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nMeet LHS 1140 b, a fascinating exoplanet orbiting its star, LHS 1140, about 15 parsecs away from us. This intriguing world offers us a glimpse into the diverse collection of planets beyond our solar system, showing us a unique combination of characteristics detected from afar.\n\nWHAT SCIENCE TELLS US\nLHS 1140 b is about 1.73 times wider than Earth. Its year is much shorter than ours, completing one orbit around its star in just 24.7 Earth days. It receives about 43% of the stellar energy that Earth gets from our Sun. Based on this energy, its estimated equilibrium temperature is about 226 Kelvin, which is around -47 degrees Celsius. This temperature is calculated by assuming how much stellar light the planet reflects and how that energy might be distributed across its surface.\n\nCOULD LIFE EXIST HERE?\nThe estimated equilibrium temperature of LHS 1140 b is quite cold. While it receives less stellar energy than Earth, we don't know if it has an atmosphere that could potentially trap heat and create warmer surface conditions. We also don't have information about its composition or whether it possesses liquid water, which are key ingredients we associate with life. These measurements provide valuable clues, but much more research is needed to determine if this distant world could ever support life.",
+        "status": "success"
+    },
+    {
+        "planet_name": "HD 189733 b",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:43:35.002495",
+        "nasa_data": {
+            "pl_name": "HD 189733 b",
+            "pl_rade": 12.66617,
+            "pl_eqt": 1209.0,
+            "pl_orbper": 2.21857567,
+            "pl_insol": 356.0,
+            "sy_dist": 19.7638,
+            "hostname": "HD 189733"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nFar beyond our Solar System, approximately 19.8 parsecs away, orbits an intriguing exoplanet named HD 189733 b. This distant world circles its host star, HD 189733, much closer than Earth orbits the Sun. Its immense size and the intense energy it receives promise extreme conditions.\n\nWHAT SCIENCE TELLS US\nHD 189733 b is truly massive; its radius is about 12.7 times larger than Earth’s. Its year is incredibly brief, completing one orbit around its star in just about 2.2 Earth days. Scientists estimate its equilibrium temperature to be around 1209 Kelvin (approximately 936 degrees Celsius). This is an estimate based on the energy received from its star, assuming even heat distribution and how much energy it reflects. This planet receives an astounding 356 times more stellar energy than Earth does.\n\nCOULD LIFE EXIST HERE?\nBased on our measurements, HD 189733 b appears an extremely challenging environment for life as we know it. Its estimated equilibrium temperature and overwhelming stellar energy suggest conditions far too hot for liquid water, vital for Earth-like life. While we know its size and proximity to its star, we don't know its composition or if it has an atmosphere. These measurements offer crucial clues, but cannot confirm habitability. Life remains an open question, though these conditions make it a very unlikely candidate.",
+        "status": "success"
+    },
+    {
+        "planet_name": "55 Cnc e",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:44:02.844020",
+        "nasa_data": {
+            "pl_name": "55 Cnc e",
+            "pl_rade": 1.875,
+            "pl_eqt": 1958.0,
+            "pl_orbper": 0.7365474,
+            "pl_insol": 2657.8322,
+            "sy_dist": 12.5855,
+            "hostname": "55 Cnc"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nImagine a world where a year lasts less than an Earth day! Meet 55 Cnc e, an exoplanet orbiting a star relatively close to our own Sun. Its incredibly short year and the immense energy it receives from its host star make it a fascinating celestial body for scientists to study.\n\nWHAT SCIENCE TELLS US\nOur data shows 55 Cnc e is about 1.9 times wider than Earth. Its orbital period is only about 0.74 Earth days, meaning a year there passes in less than 18 hours! The estimated equilibrium temperature is around 1958 Kelvin (about 3065 Fahrenheit), a calculated estimate based on the energy it receives and assumptions about how it reflects light and distributes heat. This planet is blasted with over 2,600 times more stellar energy than Earth receives from our Sun.\n\nCOULD LIFE EXIST HERE?\nGiven its extreme estimated temperature and the overwhelming amount of energy it receives, conditions on 55 Cnc e appear far too hot for liquid water or life as we know it. While we know its size, orbit, and energy environment, we don't have information about its composition, whether it has an atmosphere, or its actual surface conditions. These factors are crucial for habitability, and based on the available data, this planet is likely an infernally hot world.",
+        "status": "success"
+    },
+    {
+        "planet_name": "Kepler-16 b",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:44:19.309017",
+        "nasa_data": {
+            "pl_name": "Kepler-16 b",
+            "pl_rade": 8.4493,
+            "pl_eqt": 205.9,
+            "pl_orbper": 228.776,
+            "pl_insol": 0.2517,
+            "sy_dist": 75.0852,
+            "hostname": "Kepler-16"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nThis distant exoplanet, Kepler-16 b, orbits a star system about 75 light-years away. It's a fascinating world, with a year lasting over 228 Earth days, and boasts a radius more than eight times that of Earth.\n\nWHAT SCIENCE TELLS US\n*   Planet radius: Kepler-16 b is about 8.45 times larger in radius than Earth, making it a truly enormous world.\n*   Orbital period: Its year lasts approximately 228.8 Earth days. So, Kepler-16 b takes roughly two-thirds of an Earth year to complete one orbit around its star.\n*   Equilibrium temperature: Scientists estimate its equilibrium temperature at about 206 Kelvin (-67 degrees Celsius). This theoretical estimate considers the energy it receives, how much light it reflects, and heat distribution, but isn't necessarily its actual surface temperature.\n*   Stellar flux: Kepler-16 b receives approximately 0.25 times the energy Earth gets from our Sun, meaning it receives only about a quarter of Earth's solar energy.\n\nCOULD LIFE EXIST HERE?\nBased on its estimated equilibrium temperature and low received stellar energy, Kepler-16 b appears very cold, likely too chilly for liquid water on its surface. However, these measurements alone cannot confirm habitability. We don't know if Kepler-16 b has an atmosphere, its composition, or if water is present. Much more data is needed to understand if life could ever be supported there.",
+        "status": "success"
+    },
+    {
+        "planet_name": "WASP-12 b",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:44:38.452488",
+        "nasa_data": {
+            "pl_name": "WASP-12 b",
+            "pl_rade": 22.02564708,
+            "pl_eqt": 2601.0,
+            "pl_orbper": 1.091418901,
+            "pl_insol": 8220.584,
+            "sy_dist": 427.246,
+            "hostname": "WASP-12"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nWASP-12 b is an exoplanet orbiting a star over 400 parsecs (about 1,390 light-years) away, a true distant neighbor of our solar system. This intriguing world has captured our attention due to its incredibly short year and extremely high estimated temperature. With a radius more than 22 times that of Earth, it’s a giant compared to our home planet.\n\nWHAT SCIENCE TELLS US\nWASP-12 b is truly colossal, with a radius over 22 times larger than Earth's. Imagine Earth as a tiny marble next to a giant beach ball – that's roughly the scale difference! Its \"year\" is astonishingly brief, lasting only about 1.09 Earth days, meaning it completes an orbit in little more than a single day here. Scientists estimate WASP-12 b’s equilibrium temperature to be about 2601 Kelvin. This estimation is based on how much energy it receives from its star and assumptions about how it reflects and distributes heat. It's an incredibly hot temperature! The amount of energy WASP-12 b receives from its star is immense – over 8,220 times what Earth gets from our Sun. This incredible energy input helps explain its extreme estimated temperature.\n\nCOULD LIFE EXIST HERE?\nBased on the measurements we have, WASP-12 b’s estimated equilibrium temperature of 2601 Kelvin and the immense energy it receives make it an extraordinarily hot world. These conditions are far too extreme for liquid water, which is essential for life as we understand it. While we know its size and orbital period, we don't have information about its composition, whether it has an atmosphere, or if a solid surface even exists. These few measurements alone cannot definitively confirm or rule out life, but the extreme heat strongly suggests that conditions suitable for life like Earth's are highly improbable on WASP-12 b.",
+        "status": "success"
+    },
+    {
+        "planet_name": "KELT-9 b",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:44:56.679427",
+        "nasa_data": {
+            "pl_name": "KELT-9 b",
+            "pl_rade": 21.70058664,
+            "pl_eqt": 3921.0,
+            "pl_orbper": 1.4811235,
+            "pl_insol": 44900.0,
+            "sy_dist": 204.455,
+            "hostname": "KELT-9"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nWelcome to KELT-9 b, an extraordinary exoplanet orbiting a star over 200 parsecs away from us! This distant world presents a fascinating puzzle, with measurements revealing a colossal size, an incredibly short year, and an environment bathed in intense energy. Its extreme characteristics make it a captivating subject for astronomers studying planets beyond our solar system.\n\nWHAT SCIENCE TELLS US\nKELT-9 b is a truly massive planet, with a radius about 21.7 times larger than Earth's. Imagine over twenty Earths lined up side-by-side to get a sense of its immense scale! Its orbital period is incredibly brief, meaning a \"year\" on KELT-9 b lasts only about 1.5 Earth days as it zips around its host star. Scientists estimate its equilibrium temperature to be around 3921 Kelvin (or approximately 3648 degrees Celsius). This is an estimated temperature, based on how much energy the planet receives and assumptions about how much energy it reflects and distributes. To put this in perspective, this estimated temperature is hotter than some stars! KELT-9 b is also bombarded with an incredible amount of stellar energy, receiving about 44,900 times more energy than Earth gets from our Sun.\n\nCOULD LIFE EXIST HERE?\nBased on these measurements, KELT-9 b appears to be an extremely hostile place for life as we know it. Its estimated temperature is far too hot for liquid water, a key ingredient for life on Earth. The immense energy influx from its star would create an incredibly challenging environment. While we understand its size, orbital period, and the vast amount of energy it receives, much remains unknown. We don't have enough data to know if it has an atmosphere, what it's made of, or if it possesses a solid surface. These measurements alone cannot confirm habitability, but they strongly suggest conditions unsuitable for familiar forms of life.",
+        "status": "success"
+    },
+    {
+        "planet_name": "WASP-76 b",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:45:12.989302",
+        "nasa_data": {
+            "pl_name": "WASP-76 b",
+            "pl_rade": 20.78145022,
+            "pl_eqt": 2228.0,
+            "pl_orbper": 1.80988198,
+            "pl_insol": 4104.0,
+            "sy_dist": 194.459,
+            "hostname": "WASP-76"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nWelcome to WASP-76 b, a distant and colossal exoplanet orbiting its star, WASP-76, roughly 194.5 parsecs away from us. This intriguing world captures our imagination with its remarkably short year, immense size, and an estimated equilibrium temperature that hints at an incredibly extreme environment far beyond anything we experience on Earth.\n\nWHAT SCIENCE TELLS US\nWASP-76 b is a truly gigantic world, with a radius about 20.8 times larger than Earth's. Its \"year\" is incredibly brief, lasting only about 1.8 Earth days, meaning it orbits very close to its host star. Scientists estimate its equilibrium temperature to be around 2228 Kelvin, which is over 1950 degrees Celsius. This temperature is an estimate based on the stellar energy the planet receives, how much it reflects, and how that heat might be distributed. This extreme heat is fueled by a staggering 4,104 times more stellar energy than Earth receives from the Sun.\n\nCOULD LIFE EXIST HERE?\nBased on these measurements, WASP-76 b's estimated temperature of over 1950 degrees Celsius, driven by immense stellar energy, makes it an extraordinarily harsh environment. Such intense heat would make the presence of liquid water, essential for life as we know it, highly improbable, as it would likely boil away instantly. While we know its immense size and short orbital period, these measurements don't tell us about its specific composition or if it possesses an atmosphere. Without knowing these crucial details, and given its scorching conditions, it is highly unlikely that life could exist on WASP-76 b. These numbers help us understand the possibilities, but do not confirm habitability.",
+        "status": "success"
+    },
+    {
+        "planet_name": "GJ 1214 b",
+        "model": "gemini-2.5-flash",
+        "generated_at": "2026-11-29T19:45:30.986277",
+        "nasa_data": {
+            "pl_name": "GJ 1214 b",
+            "pl_rade": 2.733,
+            "pl_eqt": 567.0,
+            "pl_orbper": 1.580404531,
+            "pl_insol": 17.2,
+            "sy_dist": 14.6427,
+            "hostname": "GJ 1214"
+        },
+        "explanation": "A WORLD BEYOND EARTH\nImagine a world far beyond our solar system! Meet GJ 1214 b, an exoplanet orbiting a star named GJ 1214. What makes this distant world fascinating are measurements showing it's significantly larger than Earth, yet it completes its year in a remarkably short time.\n\nWHAT SCIENCE TELLS US\nGJ 1214 b has a radius about 2.7 times larger than Earth's, making it a substantially bigger planet. Its year is incredibly swift, lasting only about 1.58 Earth days due to its close orbit. From this proximity, it receives an intense 17.2 times more stellar energy than Earth gets from the Sun. Based on this energy, and how it might reflect light and distribute heat, scientists estimate its equilibrium temperature to be around 567 Kelvin (about 294 degrees Celsius). Remember, this is an estimate, not a confirmed surface temperature.\n\nCOULD LIFE EXIST HERE?\nBased on the measurements, GJ 1214 b's estimated equilibrium temperature of about 294 degrees Celsius suggests it's likely too hot for liquid water to exist on its surface. This makes conditions challenging for life as we know it. However, these measurements don't tell us about its composition or if it has an atmosphere. We cannot confirm habitability from this data alone, showing us how much more we need to learn about worlds far beyond our Sun.",
+        "status": "success"
+    }
+]
