@@ -5,6 +5,7 @@ from pathlib import Path
 from datetime import datetime
 
 # Allow imports from the backend folder
+
 BASE_FOLDER = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_FOLDER / "backend"))
 
@@ -13,7 +14,8 @@ from groq_ai import explain_planet, MODEL_NAME
 INPUT_FILE = BASE_FOLDER / "evaluation" / "generated_explanations.json"
 OUTPUT_FILE = BASE_FOLDER / "evaluation" / "groq_explanations.json"
 
-# Use the same NASA data from the original evaluation
+# Use NASA data from the original evaluation
+
 with open(INPUT_FILE, "r", encoding="utf-8") as file:
     original_results = json.load(file)
 
@@ -23,11 +25,15 @@ if len(planets) != 10 or len({p["pl_name"] for p in planets}) != 10:
     raise ValueError("Expected 10 unique planets from the original evaluation.")
 
 # Load previously saved Groq results
+
 if OUTPUT_FILE.exists():
     with open(OUTPUT_FILE, "r", encoding="utf-8") as file:
         results = json.load(file)
 else:
     results = []
+
+
+# Group results by planet name
 
 saved_results = {
     result["planet_name"]: result
@@ -40,11 +46,12 @@ print(f"Evaluating {len(planets)} planets.\n")
 for index, planet in enumerate(planets, start=1):
     name = planet["pl_name"]
 
-    # Skip previously successful explanations
-    if name in saved_results:
-        if saved_results[name]["status"] == "success":
-            print(f"[{index}/{len(planets)}] {name}: Already completed")
-            continue
+
+    # Skip completed explanations
+
+    if name in saved_results and saved_results[name]["status"] == "success":
+        print(f"[{index}/{len(planets)}] {name}: Already completed")
+        continue
 
     print(f"[{index}/{len(planets)}] Generating explanation for {name}...")
 
@@ -82,7 +89,9 @@ for index, planet in enumerate(planets, start=1):
         if p["pl_name"] in saved_results
     ]
 
-    # Save progress safely after each explanation
+
+    # Save progress after each explanation
+
     temp_file = OUTPUT_FILE.with_suffix(".tmp")
 
     with open(temp_file, "w", encoding="utf-8") as file:
@@ -90,13 +99,21 @@ for index, planet in enumerate(planets, start=1):
 
     temp_file.replace(OUTPUT_FILE)
 
+
+    # Stop if the API rate limit is reached
     if quota_exceeded:
         print("API rate limit reached. Progress saved.")
         print("Run this script again later.")
         break
 
+
+    # Wait between API requests
+
     if index < len(planets):
         time.sleep(5)
+
+
+# Count successful, failed and pending explanations
 
 successful = sum(
     result["status"] == "success"

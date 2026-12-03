@@ -4,7 +4,9 @@ from scientific_calculations import calculate_planet_properties
 
 
 def build_prompt(planet):
-    # Prepare NASA data with descriptive field names and units.
+
+    # Add clear names and units to NASA data
+
     scientific_data = {
         "Planet name": planet.get("pl_name"),
         "Planet radius (Earth radii)": planet.get("pl_rade"),
@@ -15,8 +17,12 @@ def build_prompt(planet):
         "Host star name": planet.get("hostname")
     }
 
+    # Calculate additional planet measurements
+
     calculations = calculate_planet_properties(planet)
 
+
+    # Build the shared prompt for Gemini and Groq
     prompt = f"""
 You are a friendly science educator and space storyteller
 for a website called "Dear Universe."

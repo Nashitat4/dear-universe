@@ -5,22 +5,27 @@ from pathlib import Path
 from datetime import datetime
 
 # Allow imports from the backend folder
+
 BASE_FOLDER = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_FOLDER / "backend"))
 
-from data_processing import get_planets
+
 from gemini_ai import explain_planet, MODEL_NAME
 
 OUTPUT_FILE = BASE_FOLDER / "evaluation" / "preprocessed_explanations.json"
 
+
 # Load previously saved results
+
 if OUTPUT_FILE.exists():
     with open(OUTPUT_FILE, "r", encoding="utf-8") as file:
         results = json.load(file)
 else:
     results = []
 
-# Use the same NASA data from the original evaluation
+
+# Use NASA data from the original evaluation
+
 INPUT_FILE = BASE_FOLDER / "evaluation" / "generated_explanations.json"
 
 with open(INPUT_FILE, "r", encoding="utf-8") as file:
@@ -31,7 +36,10 @@ planets = [result["nasa_data"] for result in original_results]
 if len(planets) != 10 or len({p["pl_name"] for p in planets}) != 10:
     raise ValueError("Expected 10 unique planets.")
 
+
+
 # Organize existing results by planet name
+
 saved_results = {
     result["planet_name"]: result
     for result in results
@@ -42,11 +50,11 @@ print(f"Evaluating {len(planets)} planets.\n")
 for index, planet in enumerate(planets, start=1):
     name = planet["pl_name"]
 
-    # Skip previously successful explanations
-    if name in saved_results:
-        if saved_results[name]["status"] == "success":
-            print(f"[{index}/{len(planets)}] {name}: Already completed")
-            continue
+    # Skip completed explanations
+
+    if name in saved_results and saved_results[name]["status"] == "success":
+        print(f"[{index}/{len(planets)}] {name}: Already completed")
+        continue
 
     print(f"[{index}/{len(planets)}] Generating explanation for {name}...")
 
@@ -72,21 +80,28 @@ for index, planet in enumerate(planets, start=1):
 
         print(f"Failed: {error}\n")
 
-        # Stop if the API quota has been reached
+        # Stop if the API quota is reached
+
         if "429" in str(error) or "RESOURCE_EXHAUSTED" in str(error):
             quota_exceeded = True
 
+
     # Update the result for this planet
+
     saved_results[name] = result
 
+
     # Save all existing results without losing previous progress
+
     results = [
         saved_results[p["pl_name"]]
         for p in planets
         if p["pl_name"] in saved_results
     ]
 
+
     # Save safely using a temporary file
+
     temp_file = OUTPUT_FILE.with_suffix(".tmp")
 
     with open(temp_file, "w", encoding="utf-8") as file:
@@ -99,7 +114,10 @@ for index, planet in enumerate(planets, start=1):
         print("Run this script again after the quota resets.")
         break
 
-    # Reduce the chance of API rate limit errors
+
+
+    # Wait between API requests
+
     if index < len(planets):
         time.sleep(5)
 

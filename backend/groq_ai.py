@@ -1,6 +1,8 @@
 import os
 from pathlib import Path
 
+# Load the API key from .env
+
 from dotenv import load_dotenv
 from groq import Groq
 
@@ -22,8 +24,12 @@ def explain_planet(planet):
 
     client = Groq(api_key=API_KEY)
 
-    # Use the same scientific prompt as Gemini.
+    # Use the same prompt as Gemini
+
     prompt = build_prompt(planet)
+
+
+    # Send the prompt to Groq
 
     response = client.chat.completions.create(
         model=MODEL_NAME,
@@ -36,6 +42,8 @@ def explain_planet(planet):
 
     if not explanation:
         raise ValueError("Groq returned an empty explanation.")
+
+    # Remove Markdown formatting
 
     return explanation.replace("###", "").replace("**", "").strip()
 

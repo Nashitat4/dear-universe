@@ -7,6 +7,9 @@ BASE_FOLDER = Path(__file__).resolve().parent
 INPUT_FILE = BASE_FOLDER / "generated_explanations.json"
 OUTPUT_FILE = BASE_FOLDER / "verified_measurements.csv"
 
+
+# Load the original NASA data
+
 with open(INPUT_FILE, "r", encoding="utf-8") as file:
     results = json.load(file)
 
@@ -21,6 +24,9 @@ for result in results:
     stellar_flux = planet["pl_insol"]
     distance = planet["sy_dist"]
 
+
+    # Calculate and store planet measurements
+
     rows.append({
         "Planet": planet["pl_name"],
         "Radius (Earth radii)": radius,
@@ -34,6 +40,10 @@ for result in results:
         "Distance (parsecs)": distance,
         "Distance (light-years)": round(distance * 3.26156, 2)
     })
+
+
+
+# Save the calculated measurements to a CSV file
 
 with open(OUTPUT_FILE, "w", newline="", encoding="utf-8") as file:
     writer = csv.DictWriter(file, fieldnames=rows[0].keys())

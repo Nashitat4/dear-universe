@@ -16,12 +16,16 @@ PLANET_NAMES = [
     "GJ 1214 b"
 ]
 
+# Prepare planet names for the query
 
 def get_planets():
     names = ", ".join(
         "'" + name.replace("'", "''") + "'"
         for name in PLANET_NAMES
     )
+
+
+    # Select the measurements we need from NASA
 
     query = f"""
     SELECT
@@ -35,6 +39,8 @@ def get_planets():
     FROM pscomppars
     WHERE pl_name IN ({names})
     """
+
+    # Send the query to NASA
 
     response = requests.get(
         NASA_URL,

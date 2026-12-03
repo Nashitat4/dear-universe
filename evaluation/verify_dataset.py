@@ -9,6 +9,8 @@ files = [
     "groq_explanations.json"
 ]
 
+# Load NASA data from each experiment
+
 datasets = {}
 
 for filename in files:
@@ -22,7 +24,14 @@ for filename in files:
 
     print(f"{filename}: {len(results)} explanations")
 
+
+# Use the original dataset for comparison
+
 original = datasets[files[0]]
+
+
+
+# Check if all experiments used the same NASA data
 
 for filename in files[1:]:
     if datasets[filename] == original:

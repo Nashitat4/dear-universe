@@ -10,6 +10,7 @@ with open(FOLDER / "evaluation_results.csv",
     results = list(csv.DictReader(file))
 
 # Chart 1: Scores by planet
+
 planets = [row["Planet"] for row in results]
 scores = [int(row["Total"]) for row in results]
 
@@ -28,7 +29,8 @@ plt.tight_layout()
 plt.savefig(FOLDER / "planet_scores.png", dpi=300)
 plt.close()
 
-# Chart 2: Performance by criterion
+# Chart 2: Scores by criterion
+
 criteria = [
     "Introduction",
     "Size",

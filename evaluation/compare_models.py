@@ -25,7 +25,8 @@ experiments = {
 
 colors = ["#8274C9", "#4FA3A5", "#E6A157"]
 
-# Load completed evaluation results
+# Load scores from CSV files
+
 results = {}
 
 for name, filename in experiments.items():
@@ -39,7 +40,8 @@ for name, filename in experiments.items():
                for c in criteria)
     }
 
-# Compare only planets evaluated in all three experiments
+# Find planets evaluated in all three experiments
+
 common_planets = [
     planet for planet in results["Original Gemini"]
     if all(planet in data for data in results.values())
@@ -56,13 +58,14 @@ print(f"{status} comparison using {count}/10 matching planets.\n")
 
 
 # Chart 1: Overall evaluation scores
+
 names = list(experiments.keys())
 
 averages = [
     sum(
         sum(int(results[name][planet][c]) for c in criteria)
         for planet in common_planets
-    ) / (count * 8) * 100
+    ) / (count * len(criteria)) * 100
     for name in names
 ]
 
@@ -88,7 +91,8 @@ plt.savefig(FOLDER / "model_comparison.png", dpi=300)
 plt.close()
 
 
-# Chart 2: Performance by evaluation criterion
+# Chart 2: Scores by criterion
+
 positions = np.arange(len(criteria))
 width = 0.25
 
@@ -133,6 +137,7 @@ plt.close()
 
 
 # Chart 3: Individual planet scores
+
 positions = np.arange(count)
 
 fig, ax = plt.subplots(figsize=(12, 8))

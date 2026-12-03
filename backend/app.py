@@ -10,17 +10,15 @@ from gemini_ai import explain_planet
 BASE_FOLDER = Path(__file__).resolve().parent.parent
 FRONTEND_FOLDER = BASE_FOLDER / "frontend"
 
-# Use saved explanations during frontend testing
-CACHE_ONLY = False  # Set to True to use cached explanations only
+# Set to True to use only saved explanations
+CACHE_ONLY = False
 
-
-# Saved AI explanations used when Gemini is unavailable
 CACHE_FILE = BASE_FOLDER / "evaluation" / "generated_explanations.json"
 
 app = Flask(__name__)
 
 
-# Retrieve a previously generated AI explanation
+# Find a saved explanation for the selected planet
 def get_cached_explanation(planet_name):
     try:
         with open(CACHE_FILE, "r", encoding="utf-8") as file:
@@ -45,6 +43,7 @@ def home():
     return send_from_directory(FRONTEND_FOLDER, "index.html")
 
 
+# Get planet data from NASA
 @app.route("/api/planets")
 def planets():
     try:
@@ -63,6 +62,7 @@ def planets():
 def explain():
     data = request.get_json(silent=True)
 
+    # Check if the request contains a valid planet name
     if not isinstance(data, dict):
         return jsonify({
             "error": "Please provide a planet name."
@@ -77,7 +77,7 @@ def explain():
 
     planet_name = planet_name.strip()
 
-    # Retrieve trusted scientific measurements from NASA
+    # Get planet data from NASA
     try:
         all_planets = get_planets()
 
@@ -88,73 +88,56 @@ def explain():
             "error": "Could not retrieve planet data from NASA."
         }), 503
 
-    selected_planet = next(
-        (
-            planet for planet in all_planets
-            if planet["pl_name"] == planet_name
-        ),
-        None
-    )
+    # Find the selected planet
+    selected_planet = None
+
+    for planet in all_planets:
+        if planet["pl_name"] == planet_name:
+            selected_planet = planet
+            break
 
     if selected_planet is None:
         return jsonify({
             "error": "Planet not found."
         }), 404
 
-    # Cache-only mode for frontend testing
-    if CACHE_ONLY:
-        cached = get_cached_explanation(planet_name)
+    # Generate an explanation if cache-only mode is off
+    if not CACHE_ONLY:
+        try:
+            explanation = explain_planet(selected_planet)
 
-        if cached:
             return jsonify({
                 "planet_name": planet_name,
-                "explanation": cached["explanation"],
-                "source": "cached",
-                "generated_at": cached.get("generated_at"),
-                "message": "Showing a previously generated AI explanation."
+                "explanation": explanation,
+                "source": "live"
             })
 
-        return jsonify({
-            "error": "AI explanations are temporarily unavailable. Please try again later."
-        }), 503
+        except Exception as error:
+            print("Gemini explanation error:", error)
 
+    # Use a saved explanation if needed
+    cached = get_cached_explanation(planet_name)
 
-    # Attempt to generate a live AI explanation
-    try:
-        explanation = explain_planet(selected_planet)
+    if cached:
+        message = "Showing a previously generated AI explanation."
+
+        if not CACHE_ONLY:
+            message = "Gemini is temporarily unavailable. " + message
 
         return jsonify({
             "planet_name": planet_name,
-            "explanation": explanation,
-            "source": "live"
+            "explanation": cached["explanation"],
+            "source": "cached",
+            "generated_at": cached.get("generated_at"),
+            "message": message
         })
 
-    except Exception as error:
-        print("Gemini explanation error:", error)
-
-        # Use a saved explanation if Gemini is unavailable
-        cached = get_cached_explanation(planet_name)
-
-        if cached:
-            return jsonify({
-                "planet_name": planet_name,
-                "explanation": cached["explanation"],
-                "source": "cached",
-                "generated_at": cached.get("generated_at"),
-                "message": (
-                    "Gemini is temporarily unavailable. "
-                    "Showing a previously generated AI explanation."
-                )
-            })
-
-        return jsonify({
-            "error": (
-                "AI explanations are temporarily unavailable. "
-                "Please try again later."
-            )
-        }), 503
+    return jsonify({
+        "error": "AI explanations are temporarily unavailable. Please try again later."
+    }), 503
 
 
+# Serve frontend files
 @app.route("/<path:filename>")
 def frontend_files(filename):
     return send_from_directory(FRONTEND_FOLDER, filename)

@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 
+# Load the API key from .env
 from dotenv import load_dotenv
 from google import genai
 
@@ -22,8 +23,11 @@ def explain_planet(planet):
 
     client = genai.Client(api_key=API_KEY)
 
-    # Use the shared scientific prompt.
+    # Build the prompt using planet data
+
     prompt = build_prompt(planet)
+
+    # Send the prompt to Gemini
 
     response = client.models.generate_content(
         model=MODEL_NAME,
@@ -33,8 +37,12 @@ def explain_planet(planet):
     if not response.text:
         raise ValueError("Gemini returned an empty explanation.")
 
+    # Remove Markdown formatting from the explanation
+
     return response.text.replace("###", "").replace("**", "").strip()
 
+
+# Test Gemini using the first planet
 
 if __name__ == "__main__":
     planets = get_planets()

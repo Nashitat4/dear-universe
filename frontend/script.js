@@ -397,8 +397,6 @@ function showPlanetDetails(planet, index) {
 
 
             aiButton.textContent = "Story Unfolded";
-            aiButton.disabled = true;
-
 
     } catch (error) {
     console.error(error);
